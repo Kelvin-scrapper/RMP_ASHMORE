@@ -15,6 +15,7 @@
     "RMP.ASHMORE.CURRENCYEXPOSURE.CZK.FUND.M",
     "RMP.ASHMORE.CURRENCYEXPOSURE.HUF.FUND.M",
     "RMP.ASHMORE.CURRENCYEXPOSURE.TOTAL.FUND.M",
+    "RMP.ASHMORE.CURRENCYEXPOSURE.CLP.FUND.M",
     "RMP.ASHMORE.CURRENCYEXPOSURE.MYR.BENCHMARK.M",
     "RMP.ASHMORE.CURRENCYEXPOSURE.IDR.BENCHMARK.M",
     "RMP.ASHMORE.CURRENCYEXPOSURE.MXN.BENCHMARK.M",
@@ -29,6 +30,7 @@
     "RMP.ASHMORE.CURRENCYEXPOSURE.TOTAL.BENCHMARK.M",
     "RMP.ASHMORE.CURRENCYEXPOSURE.CZK.BENCHMARK.M",
     "RMP.ASHMORE.CURRENCYEXPOSURE.HUF.BENCHMARK.M",
+    "RMP.ASHMORE.CURRENCYEXPOSURE.CLP.BENCHMARK.M",
     "RMP.ASHMORE.COUNTRYEXPOSURE.MYS.FUND.M",
     "RMP.ASHMORE.COUNTRYEXPOSURE.CHN.FUND.M",
     "RMP.ASHMORE.COUNTRYEXPOSURE.IDN.FUND.M",
@@ -40,6 +42,7 @@
     "RMP.ASHMORE.COUNTRYEXPOSURE.TUR.FUND.M",
     "RMP.ASHMORE.COUNTRYEXPOSURE.CZE.FUND.M",
     "RMP.ASHMORE.COUNTRYEXPOSURE.TOTAL.FUND.M",
+    "RMP.ASHMORE.COUNTRYEXPOSURE.COL.FUND.M",
     "RMP.ASHMORE.COUNTRYEXPOSURE.MYS.BENCHMARK.M",
     "RMP.ASHMORE.COUNTRYEXPOSURE.CHN.BENCHMARK.M",
     "RMP.ASHMORE.COUNTRYEXPOSURE.IDN.BENCHMARK.M",
@@ -55,6 +58,7 @@
     "RMP.ASHMORE.COUNTRYEXPOSURE.ROU.BENCHMARK.M",
     "RMP.ASHMORE.COUNTRYEXPOSURE.ROU.FUND.M",
     "RMP.ASHMORE.COUNTRYEXPOSURE.IND.BENCHMARK.M",
+    "RMP.ASHMORE.COUNTRYEXPOSURE.COL.BENCHMARK.M",
     "RMP.ASHMORE.FUNDSTATISTICS.YIELDTOMATURITY.FUND.M",
     "RMP.ASHMORE.FUNDSTATISTICS.AVERAGECOUPON.FUND.M",
     "RMP.ASHMORE.FUNDSTATISTICS.CURRENTYIELD.FUND.M",
@@ -158,7 +162,11 @@
     "RMP.ASHMORE.PERFORMANCEATTRIBUTION.KZT.ASSETALLOCATION.M",
     "RMP.ASHMORE.PERFORMANCEATTRIBUTION.KZT.SECURITYSELECTION.M",
     "RMP.ASHMORE.PERFORMANCEATTRIBUTION.KZT.CURRENCYEFFECT.M",
-    "RMP.ASHMORE.PERFORMANCEATTRIBUTION.KZT.TOTAL.M"
+    "RMP.ASHMORE.PERFORMANCEATTRIBUTION.KZT.TOTAL.M",
+    "RMP.ASHMORE.PERFORMANCEATTRIBUTION.IDR.ASSETALLOCATION.M",
+    "RMP.ASHMORE.PERFORMANCEATTRIBUTION.IDR.SECURITYSELECTION.M",
+    "RMP.ASHMORE.PERFORMANCEATTRIBUTION.IDR.CURRENCYEFFECT.M",
+    "RMP.ASHMORE.PERFORMANCEATTRIBUTION.IDR.TOTAL.M"
   ],
   "descriptions": [
     null,
@@ -176,6 +184,7 @@
     "Currency exposure, Czech Koruna, Fund",
     "Currency exposure, Hungarian Forint, Fund",
     "Currency exposure, Total number of currencies, Fund",
+    "Currency exposure, Colombian Peso, Fund",
     "Currency exposure, Malaysian Ringgit, Benchmark",
     "Currency exposure, Indonesian Rupiah, Benchmark",
     "Currency exposure, Mexican Peso, Benchmark",
@@ -190,6 +199,7 @@
     "Currency exposure, Total number of currencies, Benchmark",
     "Currency exposure, Czech Koruna, Benchmark",
     "Currency exposure, Hungarian Forint, Benchmark",
+    "Currency exposure, Colombian Peso, Benchmark",
     "Country exposure, Malaysia, Fund",
     "Country exposure, China, Fund",
     "Country exposure, Indonesia, Fund",
@@ -201,6 +211,7 @@
     "Country exposure, Turkiye, Fund",
     "Country exposure, Czech Republic, Fund",
     "Country exposure, Total number of countries, Fund",
+    "Country exposure, Colombia, Fund",
     "Country exposure, Malaysia, Benchmark",
     "Country exposure, China, Benchmark",
     "Country exposure, Indonesia, Benchmark",
@@ -216,6 +227,7 @@
     "Country exposure, Romania, Benchmark",
     "Country exposure, Romania, Fund",
     "Country exposure, india, Benchmark",
+    "Country exposure, Colombia, Benchmark",
     "Fund statistics, Yield to maturity, Fund",
     "Fund statistics, Average coupon, Fund",
     "Fund statistics, Current yield, Fund",
@@ -319,6 +331,10 @@
     "Performance attribution, Kazakhstani Tenge, Asset Allocation",
     "Performance attribution, Kazakhstani Tenge, Security Selection",
     "Performance attribution, Kazakhstani Tenge, Currency Effect",
-    "Performance attribution, Kazakhstani Tenge, Total"
+    "Performance attribution, Kazakhstani Tenge, Total",
+    "Performance attribution, Indonesian Rupiah, Asset Allocation",
+    "Performance attribution, Indonesian Rupiah, Security Selection",
+    "Performance attribution, Indonesian Rupiah, Currency Effect",
+    "Performance attribution, Indonesian Rupiah, Total"
   ]
 }

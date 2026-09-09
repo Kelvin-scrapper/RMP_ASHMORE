@@ -12,7 +12,7 @@ Responsibility: EXTRACT + TRANSFORM.
 Raw file layout (PDF, ~2 pages):
   Page 1: Fund Statistics, Currency Exposure, Country Exposure tables
   Page 1/2: Performance Attribution table
-  158 series total → loaded from headers.json
+  166 series total → loaded from headers.json
 
 Output: 2 header rows (codes, descriptions) + data rows, one row per period.
 """
@@ -30,7 +30,7 @@ import pdfplumber
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-# 158 series → load from headers.json
+# 166 series → load from headers.json
 with open(os.path.join(os.path.dirname(__file__), "headers.json"), encoding="utf-8") as _f:
     COLUMN_HEADERS = json.load(_f)
 
